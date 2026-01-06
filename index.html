@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Mini JavaScript Projects</title>
+</head>
+<body>
+  <h1>🚀 Mini JavaScript Projects</h1>
+
+  <!--Counter App -->
+  <div class="box">
+    <h2>Counter App</h2>
+    <h3 id="count">0</h3>
+    <button onclick="counter('increment')">+</button>
+    <button onclick="counter('decrement')">-</button>
+    <button onclick="counter('reset')">Reset</button>
+
+  </div>
+
+  <!--Login App -->
+<div class="box">
+  <h2>Login App</h2>
+
+  <input type="text" id="username" placeholder="Username"><br><br>
+  <div class="pass" >
+    <input type="password" id="password" placeholder="Password">
+    <span class="icon" onclick="togglePassword()">
+      👁
+    </span>
+  </div>
+  <br><br>
+
+  <button onclick="login()">Login</button>
+  <p class="result" id="loginMsg"></p>
+</div>
+
+  <!--Number Checker -->
+  <div class="box">
+    <h2>Number Checker</h2>
+    <input type="number" id="number" placeholder="Enter number"><br>
+    <button onclick="checkNumber()">Check</button>
+    <p class="result" id="numberResult"></p>
+  </div>
+
+  <script src="app.js"></script>
+
+ </body>
+ </html>
